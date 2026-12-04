@@ -1,30 +1,144 @@
-<h1 align="center">👋, I'm Kulanthaisamy s</h1>
-<h3 align="center">A passionate Full Stack developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kulanthai577-prog&label=Profile%20views&color=0e75b6&style=flat" alt="kulanthai577-prog" /> </p>
+# 👋 Hi, I'm Kulanthaisamy S
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kulanthai577-prog" alt="kulanthai577-prog" /></a> </p>
+### Junior Data Scientist | AI & Machine Learning Enthusiast
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+**Building Intelligent Solutions with Data, AI & Technology**
 
-- 🌱 I’m currently learning **MERN-STACK**
+<img src="https://komarev.com/ghpvc/?username=kulanthai577-prog&label=PROFILE+VIEWS&color=2563eb&style=for-the-badge" />
 
-- 👨‍💻 All of my projects are available at [https://github.com/kulanthai577-prog](https://github.com/kulanthai577-prog)
+</div>
 
-- 💬 Ask me about **HTML,Css,Bootstarp,JavaScript,React,Mongo DB,Express js,Node js,My SQL,E**
+---
 
-- 📫 How to reach me **kulanthai577@gmail.com**
+## 🚀 About Me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+I'm a Junior Data Scientist at **Immortal Future Inotech**, passionate about Artificial Intelligence, Machine Learning, Data Science, and building intelligent technology solutions.
+
+I enjoy exploring AI-powered applications, analyzing business problems, and developing practical technology solutions.
+
+- 💼 Currently working as a Junior Data Scientist.
+- 🤖 Interested in Artificial Intelligence & Machine Learning.
+- 🐍 Working with Python and SQL.
+- 🧠 Exploring Generative AI, LLMs & AI Automation.
+- 💻 Background in Full Stack Development (MERN).
+- 🎯 Career Goal: Data Scientist / AI-ML Engineer.
+
+---
+
+## 🛠️ Technical Skills
+
+### 👨‍💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,mysql" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+### 📊 Data Science & AI
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kulanthai577-prog&show_icons=true&locale=en&layout=compact" alt="kulanthai577-prog" /></p>
+<p>
+<img src="https://img.shields.io/badge/Data%20Science-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Machine%20Learning-16A34A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative%20AI-9333EA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-DB2777?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-F59E0B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI%20Automation-0891B2?style=for-the-badge" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kulanthai577-prog&show_icons=true&locale=en" alt="kulanthai577-prog" /></p>
+### 🌐 Full Stack Development
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kulanthai577-prog&" alt="kulanthai577-prog" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,express,mongodb" />
+</p>
 
+### 🔧 Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 💻 Professional Experience
+
+**Junior Data Scientist**
+ 
+Immortal Future Inotech | June 2026 – Present
+
+- AI-focused product development.
+- ERP and ISP workflow improvements.
+- AI-assisted development and prompt engineering.
+- Functional testing and requirement analysis.
+- Exploring Data Science and Generative AI applications.
+
+---
+
+## 📂 Featured Projects
+
+Explore my repositories and development work:
+
+- Full Stack Web Applications
+- Database Management Projects
+- MERN Stack Applications
+- AI & Data Science Projects
+
+More projects coming soon!
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Python Programming
+- SQL & Database Management
+- Data Analysis
+- Machine Learning
+- Generative AI
+- Large Language Models
+- AI Engineering
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kulanthai577-prog&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kulanthai577-prog&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=kulanthai577-prog&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/kulanthai577-prog">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/s-kulanthaisamy/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:kulanthaisamy577@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Learn | Build | Innovate | Grow
+
+**Always Exploring. Always Building. Always Learning.**
+
+</div>
